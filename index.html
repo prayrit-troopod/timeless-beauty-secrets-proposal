@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark">
+<title>Troopod × Timeless Beauty Secrets · German Shopify Store SOW</title>
+<meta name="claude:search" content="A scope-of-work proposal from Troopod for a German Shopify soap store: proposed homepage structure, scope, seven templates, SEO setup, team, four-week timeline, revision policy, pricing with a bundle, assets needed and terms. Dark sidebar document with purple accents where every section fits one screen, like an agency SOW or statement of work.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<style>
+:root{--bg:#0B0B0D;--bg2:#111116;--bg3:#18181F;--accent:#8B6BF7;--accent2:#7B5CF5;--accent-lt:#B49CFB;--accent-dim:rgba(139,107,247,.08);--accent-border:rgba(139,107,247,.24);--green:#4FD18B;--green-dim:rgba(79,209,139,.1);--amber:#E8A23D;--amber-dim:rgba(232,162,61,.1);--text:#F2F2F4;--text2:#9A9AAB;--text3:#5C5C68;--border:rgba(255,255,255,.06);--border2:rgba(255,255,255,.11);--bar:61px}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--bar)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--accent-lt)}
+.shell{display:flex;min-height:100vh}
+
+/* sidebar */
+.sidebar{width:236px;position:fixed;inset:0 auto 0 0;background:#0D0D12;border-right:1px solid var(--border);display:flex;flex-direction:column;z-index:100;overflow-y:auto}
+.sb-logo{padding:18px 20px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:11px}
+.logo-ic{width:30px;height:30px;background:var(--accent);border-radius:8px;display:grid;place-items:center;font-size:14px;font-weight:700;color:#fff;flex-shrink:0}
+.logo-text{font-size:15px;font-weight:600}
+.logo-sub{font-size:11px;color:var(--text3);font-family:'DM Mono',monospace}
+.sb-group{font-size:10px;color:var(--text3);letter-spacing:1.3px;text-transform:uppercase;font-family:'DM Mono',monospace;padding:16px 20px 6px}
+.nav{display:flex;align-items:center;gap:11px;padding:8px 20px;cursor:pointer;font-size:13.5px;color:var(--text2);border-left:2px solid transparent}
+.nav:hover{color:var(--text);background:rgba(255,255,255,.025)}
+.nav.on{color:var(--accent);border-left-color:var(--accent);background:var(--accent-dim)}
+.nav-n{font-family:'DM Mono',monospace;font-size:11px;color:var(--text3);width:18px}
+.nav.on .nav-n{color:var(--accent)}
+.sb-ft{margin-top:auto;padding:14px 20px;border-top:1px solid var(--border)}
+.sb-link{display:flex;align-items:center;gap:8px;margin-bottom:9px;color:var(--text2);text-decoration:none;font-size:13px}
+.sb-link:hover{color:var(--accent-lt)}.sb-link i:last-child{margin-left:auto;font-size:12px}
+.sb-pill{display:inline-flex;align-items:center;gap:7px;background:var(--accent-dim);border:1px solid var(--accent-border);border-radius:20px;padding:6px 12px;font-size:12px;color:var(--accent)}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* main */
+.main{margin-left:236px;flex:1}
+.topbar{position:sticky;top:0;z-index:90;height:var(--bar);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(32px,4vw,72px);background:rgba(11,11,13,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.topbar-title{font-size:14px;font-weight:500}
+.topbar-meta{font-size:11px;color:var(--text3);font-family:'DM Mono',monospace}
+.status-pill{display:flex;align-items:center;gap:7px;background:var(--amber-dim);border:1px solid rgba(232,162,61,.28);border-radius:20px;padding:5px 13px;font-size:12px;color:var(--amber);font-weight:500}
+.status-pill .dot{background:var(--amber)}
+.content{max-width:1400px;margin:0 auto;padding:0 clamp(32px,4vw,72px)}
+
+/* one screen per section */
+.sec{min-height:calc(100vh - var(--bar));min-height:calc(100svh - var(--bar));display:flex;flex-direction:column;justify-content:center;gap:22px;padding:36px 0;border-top:1px solid var(--border);scroll-margin-top:var(--bar)}
+.sec:first-child{border-top:0}
+.eye{font-size:11px;font-weight:500;color:var(--accent);letter-spacing:1.6px;text-transform:uppercase;font-family:'DM Mono',monospace;margin-bottom:10px}
+h1{font-size:clamp(30px,2.6vw,42px);font-weight:600;letter-spacing:-.04em;line-height:1.1}
+h1 em{font-style:normal;color:var(--accent-lt)}
+.lede{font-size:16px;color:var(--text2);max-width:760px;margin-top:10px}
+.co{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-weight:600;font-size:16px}
+.co span{color:var(--text3);font-weight:400}
+.lbl{font-size:11px;color:var(--text3);letter-spacing:1.2px;text-transform:uppercase;font-family:'DM Mono',monospace;margin-bottom:10px}
+
+/* grids and item cards */
+.grid{display:grid;gap:12px;grid-template-columns:repeat(var(--c,3),minmax(0,1fr))}
+.it{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.it.acc{background:var(--accent-dim);border-color:var(--accent-border)}
+.it .k{display:flex;align-items:center;gap:8px;font:500 11px 'DM Mono',monospace;color:var(--accent);letter-spacing:.6px;text-transform:uppercase;margin-bottom:8px}
+.it .k i{font-size:17px;color:var(--accent-lt)}
+.it h3{font-size:15px;font-weight:600;margin-bottom:4px;letter-spacing:-.01em}
+.it p,.it li{font-size:13.5px;color:var(--text2);line-height:1.5}
+.it ul{padding-left:16px;margin-top:6px}.it li{margin:3px 0}.it li::marker{color:var(--accent)}
+.note{padding:11px 14px;background:var(--amber-dim);border:1px solid rgba(232,162,61,.24);border-radius:10px;font-size:13.5px;color:var(--amber)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.split.wide{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+
+/* structure */
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;border-radius:8px;padding:11px 18px;font-size:14px;font-weight:600;text-decoration:none;min-height:44px}
+.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fr{display:flex;gap:10px;align-items:flex-start;background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:10px 12px}
+.fr b{font:500 11px 'DM Mono',monospace;color:var(--accent-lt);background:var(--accent-dim);border:1px solid var(--accent-border);border-radius:6px;padding:2px 7px;flex-shrink:0;margin-top:1px}
+.fr strong{display:block;font-size:13.5px;font-weight:600}
+.fr span{font-size:12.5px;color:var(--text2);line-height:1.45}
+
+/* metrics + chips */
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.m{background:var(--bg2);border:1px solid var(--border2);border-radius:12px;padding:16px;text-align:center}
+.m-n{font:700 30px/1 'DM Mono',monospace;color:var(--accent);letter-spacing:-.04em}
+.m-l{font-size:12.5px;color:var(--text3);margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--bg3);border:1px solid var(--border2);border-radius:8px;padding:6px 12px;font-size:13px;font-weight:500}
+.chip i{color:var(--accent);font-size:15px}
+
+/* lists inside cards */
+.row{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--border);font-size:13.5px;color:var(--text2)}
+.row:last-child{border-bottom:0;padding-bottom:0}
+.row i{flex-shrink:0;margin-top:2px;font-size:15px}
+.row strong{color:var(--text);font-weight:600}
+.x i{color:var(--amber)}.a i{color:var(--accent)}
+
+/* team */
+.team .it{text-align:center}
+.tic{width:40px;height:40px;border-radius:50%;background:var(--accent-dim);border:1px solid var(--accent-border);display:grid;place-items:center;font-size:19px;color:var(--accent-lt);margin:0 auto 8px}
+.role{font:500 11.5px 'DM Mono',monospace;color:var(--accent);margin-bottom:6px}
+
+/* timeline */
+.wk{font:500 11.5px 'DM Mono',monospace;color:var(--accent)}
+.wkd{font-size:11px;color:var(--text3);margin-bottom:8px}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.tags span{font:500 10.5px 'DM Mono',monospace;color:var(--text3);background:var(--bg3);border:1px solid var(--border);border-radius:5px;padding:2px 7px}
+
+/* revisions */
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font:500 11px 'DM Mono',monospace;color:var(--text3);letter-spacing:.8px;text-transform:uppercase;padding:9px 12px;border-bottom:1px solid var(--border2);background:var(--bg3)}
+td{padding:10px 12px;font-size:13.5px;color:var(--text2);border-bottom:1px solid var(--border);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{color:var(--text);font-weight:500;white-space:nowrap}
+.tbl{background:var(--bg2);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.badge{display:inline-block;font:500 11px 'DM Mono',monospace;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.bg{background:var(--green-dim);color:var(--green);border:1px solid rgba(79,209,139,.22)}
+.ba{background:var(--amber-dim);color:var(--amber);border:1px solid rgba(232,162,61,.22)}
+
+/* pricing */
+.prices{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.pc{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:18px;position:relative;display:flex;flex-direction:column}
+.pc.rec{border-color:var(--accent);background:linear-gradient(170deg,rgba(139,107,247,.1),var(--bg2) 55%)}
+.ptag{position:absolute;top:14px;right:14px;font:600 10px 'DM Mono',monospace;letter-spacing:.8px;text-transform:uppercase;background:var(--accent);color:#fff;border-radius:6px;padding:3px 8px}
+.ptype{font:500 11px 'DM Mono',monospace;color:var(--accent);letter-spacing:.8px;text-transform:uppercase}
+.pname{font-size:16px;font-weight:600;margin-top:3px}
+.pamt{font-size:30px;font-weight:700;color:var(--accent);letter-spacing:-.04em;margin-top:8px;line-height:1.1}
+.pamt small{font:500 13px 'DM Mono',monospace;color:var(--text3);letter-spacing:0}
+.psub{font:400 12px 'DM Mono',monospace;color:var(--text3);margin:4px 0 10px}
+.pi{display:flex;gap:8px;font-size:13px;color:var(--text2);margin-bottom:6px;line-height:1.45}
+.pi i{color:var(--accent);margin-top:3px;flex-shrink:0}
+.pay{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 0;border-bottom:1px solid var(--border);font-size:13.5px}
+.pay:last-child{border-bottom:0;padding-bottom:0}
+.pay b{font:600 15px 'DM Mono',monospace;color:var(--accent);white-space:nowrap}
+.pay b small{font-size:11px;color:var(--text3);font-weight:400}
+.pay span small{display:block;font-size:12px;color:var(--text3)}
+
+/* next steps */
+.own{display:inline-block;margin-top:8px;font:500 11px 'DM Mono',monospace;color:var(--text3);border:1px solid var(--border);background:var(--bg3);border-radius:6px;padding:2px 8px}
+
+/* T&C */
+.terms .it h4{font:500 11px 'DM Mono',monospace;color:var(--accent);letter-spacing:.8px;text-transform:uppercase;margin-bottom:10px}
+.term{padding:7px 0;border-bottom:1px solid var(--border)}
+.term:last-child{border-bottom:0;padding-bottom:0}
+.term strong{display:block;font-size:13px;font-weight:600}
+.term span{font-size:12.5px;color:var(--text2);line-height:1.45}
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+
+/* rail controls (phone only) */
+.rnav{display:none}
+
+/* mobile bar */
+.mob-bar{display:none;position:fixed;top:0;left:0;right:0;z-index:200;height:var(--bar);background:rgba(11,11,13,.96);border-bottom:1px solid var(--border);padding:0 16px;align-items:center;gap:12px}
+.hamburger{background:none;border:1px solid var(--border2);border-radius:8px;cursor:pointer;width:40px;height:40px;display:grid;place-content:center;gap:4px}
+.hamburger span{display:block;width:18px;height:2px;background:var(--text);border-radius:2px}
+.mob-t{font-size:14px;font-weight:600}.mob-s{font:400 10px 'DM Mono',monospace;color:var(--text3)}
+.mob-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:149}
+.mob-overlay.open{display:block}
+.sidebar.open{transform:none!important}
+
+@media (min-height:1000px) and (min-width:1200px){.sec{gap:28px}h1{font-size:44px}}
+@media (max-width:1200px) and (min-width:769px){
+  .grid{--c:2!important}.prices{grid-template-columns:1fr 1fr}.prices .rec{grid-column:1/-1}
+  .flow{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ===== phone: every section fits one screen ===== */
+@media (max-width:768px){
+  :root{--bar:58px}
+  .mob-bar{display:flex}
+  .sidebar{transform:translateX(-100%);transition:transform .25s;width:280px;z-index:150}
+  .main{margin-left:0;padding-top:var(--bar)}
+  .topbar{display:none}
+  .content{padding:0 16px}
+  .sec{gap:14px;padding:20px 0}
+  h1{font-size:23px;letter-spacing:-.03em}
+  .eye{margin-bottom:6px;font-size:10.5px}
+  .lede{font-size:14px;margin-top:6px}
+  .co{margin-bottom:10px;font-size:14px}
+  .hide-m{display:none!important}
+  .split,.split.wide{grid-template-columns:1fr;gap:14px}
+  .it{padding:14px 15px}
+  .it p,.it li{font-size:13px}
+  .rail{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:86%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:0 16px;scroll-padding:0 16px}
+  .rail::-webkit-scrollbar{display:none}
+  .rail>*{scroll-snap-align:start}
+  .rnav{display:flex;align-items:center;justify-content:space-between;margin-top:-4px}
+  .rnav span{font:500 11px 'DM Mono',monospace;color:var(--text3)}
+  .rnav div{display:flex;gap:8px}
+  .rnav button{width:44px;height:36px;border-radius:8px;border:1px solid var(--border2);background:var(--bg3);color:var(--text);font-size:16px;display:grid;place-items:center;cursor:pointer}
+  .rnav button:disabled{opacity:.35}
+  .flow{grid-template-columns:1fr 1fr;gap:6px}
+  .fr{padding:8px 9px;gap:7px}.fr span{display:none}.fr strong{font-size:12.5px;line-height:1.3}
+  .metrics{grid-template-columns:repeat(2,1fr);gap:8px}
+  .m{padding:10px}.m-n{font-size:22px}.m-l{font-size:11.5px;margin-top:4px}
+  .chip{font-size:12px;padding:4px 9px}
+  .team{--c:2!important;gap:8px}
+  .team .it{padding:12px 10px}.team .it p{display:none}
+  .tic{width:34px;height:34px;font-size:16px;margin-bottom:6px}
+  .prices{grid-template-columns:none;grid-auto-columns:86%}
+  .pamt{font-size:26px}
+  .pc{padding:14px 15px}.pi{margin-bottom:4px;font-size:12.5px}.psub{margin:2px 0 8px}
+  #commercials .grid{gap:8px}#commercials .grid .it{padding:11px 14px}#commercials .pay{padding:5px 0}#commercials .grid .k{margin-bottom:4px;font-size:10px;letter-spacing:.3px}#commercials .pay small{display:none}#commercials .pay{font-size:13px}#commercials .pay b{font-size:14px}
+  .note{font-size:12.5px;padding:9px 12px}
+  td,th{padding:8px 10px;font-size:12.5px}
+  .tbl td:nth-child(3),.tbl th:nth-child(3){display:none}
+  .acc-m>summary{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600;min-height:28px}
+  .acc-m>summary::after{content:"+";color:var(--accent);font-size:18px}
+  .acc-m[open]>summary::after{content:"–"}
+  .acc-m[open]>summary{margin-bottom:10px}
+  .btn{padding:10px 14px;font-size:13.5px}
+}
+@media (min-width:769px){.acc-m>summary{display:none}}
+/* short screens (small laptops, small phones) */
+@media (min-width:769px) and (max-height:820px){
+  .sec{gap:14px;padding:22px 0}h1{font-size:32px}.eye{margin-bottom:6px}.lede{font-size:15px;margin-top:6px}
+  .it{padding:13px 15px}.it .k{margin-bottom:5px}.it p,.it li{font-size:13px}
+  .pc{padding:14px 16px}.pamt{font-size:26px;margin-top:4px}.psub{margin:2px 0 6px}.pi{margin-bottom:3px;font-size:12.5px}
+  #commercials .grid .it{padding:10px 14px}#commercials .pay{padding:4px 0}
+  .row{padding:6px 0;font-size:13px}
+}
+@media (max-width:768px) and (max-height:780px){
+  .sec{gap:10px;padding:14px 0}h1{font-size:21px}
+  #commercials .psub{display:none}.pamt{font-size:23px}.pc .pname{font-size:15px}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="mob-bar">
+    <button class="hamburger" id="hamb" aria-label="Open sections menu"><span></span><span></span><span></span></button>
+    <div><div class="mob-t">Troopod</div><div class="mob-s" id="sectionHint">01 · Proposed Structure</div></div>
+  </div>
+  <div class="mob-overlay" id="mobOverlay"></div>
+
+  <nav class="sidebar" aria-label="Sections">
+    <div class="sb-logo"><div class="logo-ic">T</div><div><div class="logo-text">Troopod</div><div class="logo-sub">Timeless · SOW 2026</div></div></div>
+    <div class="sb-group">Overview</div>
+    <div class="nav on" data-sec="structure"><span class="nav-n">01</span>Proposed Structure</div>
+    <div class="nav" data-sec="welcome"><span class="nav-n">02</span>Project Overview</div>
+    <div class="nav" data-sec="brief"><span class="nav-n">03</span>Understanding the Brief</div>
+    <div class="sb-group">Scope</div>
+    <div class="nav" data-sec="scope"><span class="nav-n">04</span>Scope of Work</div>
+    <div class="nav" data-sec="templates"><span class="nav-n">05</span>Templates</div>
+    <div class="nav" data-sec="seo"><span class="nav-n">06</span>SEO Setup</div>
+    <div class="nav" data-sec="deliverables"><span class="nav-n">07</span>Deliverables</div>
+    <div class="sb-group">Execution</div>
+    <div class="nav" data-sec="team"><span class="nav-n">08</span>Team &amp; Resources</div>
+    <div class="nav" data-sec="timeline"><span class="nav-n">09</span>Timeline &amp; Milestones</div>
+    <div class="nav" data-sec="revisions"><span class="nav-n">10</span>Revision Policy</div>
+    <div class="sb-group">Commercial</div>
+    <div class="nav" data-sec="commercials"><span class="nav-n">11</span>Commercials</div>
+    <div class="nav" data-sec="assets"><span class="nav-n">12</span>Assets Required</div>
+    <div class="nav" data-sec="nextsteps"><span class="nav-n">13</span>Next Steps</div>
+    <div class="nav" data-sec="tnc"><span class="nav-n">14</span>Terms &amp; Conditions</div>
+    <div class="sb-ft">
+      <a class="sb-link" href="https://prayrit-troopod.github.io/timeless-beauty-secrets-de-structure/" target="_blank" rel="noopener"><i class="ph ph-layout"></i>Homepage structure<i class="ph-bold ph-arrow-up-right"></i></a>
+      <a class="sb-link" href="https://troopoddeck.pages.dev/" target="_blank" rel="noopener"><i class="ph ph-presentation-chart"></i>Troopod deck<i class="ph-bold ph-arrow-up-right"></i></a>
+      <div class="sb-pill"><div class="dot"></div>Timeless × Troopod</div>
+    </div>
+  </nav>
+
+  <div class="main">
+    <div class="topbar">
+      <div><div class="topbar-title">Timeless Beauty Secrets · German Shopify Store</div><div class="topbar-meta">Scope of Work · Design, Shopify Development &amp; SEO · December 2026</div></div>
+      <div class="status-pill"><div class="dot"></div>Awaiting Sign-off</div>
+    </div>
+
+    <div class="content">
+
+      <section class="sec" id="structure">
+        <div class="split wide" style="align-items:center">
+          <div>
+            <div class="co">Troopod <span>×</span> Timeless Beauty Secrets</div>
+            <div class="eye">01 · Proposed Structure</div>
+            <h1>The <em>proposed homepage structure</em></h1>
+            <p class="lede">We mapped how the German store's homepage should work: a fragrance-first store, a calm story-led store, and the mix we recommend for your soaps, with every block annotated.</p>
+            <div style="margin-top:18px"><a class="btn" href="https://prayrit-troopod.github.io/timeless-beauty-secrets-de-structure/" target="_blank" rel="noopener">Open the structure <i class="ph-bold ph-arrow-up-right"></i></a></div>
+            <p class="note hide-m" style="margin-top:18px"><strong>Structure only.</strong> Layout and purpose, not final visuals. Colours, type and photography are designed in Week 1 from your brand guidelines.</p>
+          </div>
+          <div>
+            <div class="lbl">Recommended homepage, top to bottom</div>
+            <div class="flow" id="homeflow"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="welcome">
+        <div>
+          <div class="eye">02 · Project Overview</div>
+          <h1>A German Shopify store that <em>sells on scent</em></h1>
+          <p class="lede hide-m">Troopod's proposal for Timeless Beauty Secrets' German website: brief, scope, templates, SEO, team, timeline, revisions and commercials.</p>
+        </div>
+        <div class="metrics">
+          <div class="m"><div class="m-n">Shopify</div><div class="m-l">Store built and launched</div></div>
+          <div class="m"><div class="m-n">7</div><div class="m-l">Templates, desktop + mobile</div></div>
+          <div class="m"><div class="m-n">4 wks</div><div class="m-l">2 design + 2 build</div></div>
+          <div class="m"><div class="m-n">DE · EN</div><div class="m-l">Languages, € and CHF</div></div>
+        </div>
+        <div class="grid rail" style="--c:4" data-rail>
+          <div class="it"><div class="k"><i class="ph ph-pencil-ruler"></i>Design</div><h3>UI/UX for 7 templates</h3><p>Desktop and mobile designs for the whole store, on the recommended structure and your brand guidelines.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-storefront"></i>Shopify</div><h3>A fast Shopify store</h3><p>Packs of 4, 8 and 12, mixed fragrances, subscribe-and-save and the custom-fragrance builder.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-globe"></i>Germany</div><h3>Germany and Switzerland</h3><p>German and English, euro and Swiss franc, repeatable for the UK and France later.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-magnifying-glass"></i>SEO</div><h3>German SEO from day one</h3><p>Keywords, meta data, structured data and indexing set up before launch.</p></div>
+        </div>
+        <div class="chips">
+          <div class="chip"><i class="ph ph-house"></i>Home</div><div class="chip"><i class="ph ph-squares-four"></i>Collection</div><div class="chip"><i class="ph ph-package"></i>Product</div><div class="chip"><i class="ph ph-flask"></i>Fragrance builder</div><div class="chip"><i class="ph ph-book-open"></i>Our story</div><div class="chip"><i class="ph ph-gift"></i>Gifting</div><div class="chip"><i class="ph ph-lifebuoy"></i>Support &amp; legal</div>
+        </div>
+      </section>
+
+      <section class="sec" id="brief">
+        <div>
+          <div class="eye">03 · Understanding the Brief</div>
+          <h1>The brief, and <em>how we read it</em></h1>
+          <p class="lede hide-m">From our kickoff call and your questionnaire answers, this is what the German store needs to do.</p>
+        </div>
+        <div class="grid rail" style="--c:3" data-rail>
+          <div class="it"><div class="k">01</div><h3>Sell a range built on fragrance choice</h3><p>75 g bars in 15 to 18 fragrances, in packs of 4, 8 and 12 with mixed fragrances. Choice of fragrance leads the store.</p></div>
+          <div class="it"><div class="k">02</div><h3>Convert cold Meta traffic in DE and CH</h3><p>Engaging and browsable for first-time visitors, while people who know what they want buy in a few taps.</p></div>
+          <div class="it"><div class="k">03</div><h3>Earn trust for a brand shipping from India</h3><p>Free delivery, about 4 working days via FedEx, tracking on the site, reviews and a clear how-it's-made story.</p></div>
+          <div class="it"><div class="k">04</div><h3>Premium and calm, with its own identity</h3><p>You admire Lush and Aesop for their identity and dislike sites that feel too transactional. The fragrances bring the colour.</p></div>
+          <div class="it"><div class="k">05</div><h3>Tell the made-from-scratch story</h3><p>Your own coconut-oil base, pure glycerin and hand-made bars set you apart from shower gel and body wash.</p></div>
+          <div class="it"><div class="k">06</div><h3>Built to grow</h3><p>More soap types, body moisturiser, body care and gift boxes in year one; the UK and France later.</p></div>
+        </div>
+      </section>
+
+      <section class="sec" id="scope">
+        <div>
+          <div class="eye">04 · Scope of Work</div>
+          <h1>What we <em>design, build and set up</em></h1>
+        </div>
+        <div class="grid rail" style="--c:4" data-rail>
+          <div class="it"><div class="k">01 · Design</div><h3>UI/UX for 7 templates</h3><p>Desktop and mobile, mobile-first since most Meta traffic arrives on phones.</p></div>
+          <div class="it"><div class="k">02 · Shopify</div><h3>Theme build</h3><p>The approved templates as a fast Shopify theme your team can edit, tested across devices.</p></div>
+          <div class="it"><div class="k">03 · Shopify</div><h3>Packs and the fragrance builder</h3><p>Packs of 4, 8 and 12 with any mix, "Build your pack", subscribe-and-save and the custom-notes soap page (min. 12 bars).</p></div>
+          <div class="it"><div class="k">04 · Shopify</div><h3>Germany and Switzerland setup</h3><p>German and English, € and CHF pricing, the .de domain connected, repeatable for new countries.</p></div>
+          <div class="it"><div class="k">05 · Shopify</div><h3>Apps and integrations</h3><p>FedEx tracking, order messages, photo reviews, chat bot, referral, Meta pixel + Conversions API, GA4 and Clarity.</p></div>
+          <div class="it"><div class="k">06 · Shopify</div><h3>Payment setup support</h3><p>We help choose and connect payment methods that pay out to your Indian entity, once your provider approves them.</p></div>
+          <div class="it"><div class="k">07 · SEO</div><h3>German SEO setup</h3><p>One-time setup before launch: keywords, meta data, structured data, language tags and indexing.</p></div>
+          <details class="it acc-m" style="border-color:rgba(232,162,61,.24)" open>
+            <summary>Not included (5)</summary>
+            <div class="k hide-m" style="color:var(--amber)">Not included</div>
+            <div class="row x"><i class="ph ph-x-circle"></i><span><strong>German copy and translation:</strong> you provide it; we place it.</span></div>
+            <div class="row x"><i class="ph ph-x-circle"></i><span><strong>Legal texts and EU compliance:</strong> stay with you or your legal advisor.</span></div>
+            <div class="row x"><i class="ph ph-x-circle"></i><span><strong>Shopify plan, paid apps, payment fees:</strong> paid by you directly.</span></div>
+            <div class="row x"><i class="ph ph-x-circle"></i><span><strong>Images and creatives:</strong> billed at the rates in section 11.</span></div>
+            <div class="row x"><i class="ph ph-x-circle"></i><span><strong>Ad management and ongoing SEO.</strong></span></div>
+          </details>
+        </div>
+      </section>
+
+      <section class="sec" id="templates">
+        <div>
+          <div class="eye">05 · Templates</div>
+          <h1><em>7 templates</em> for the whole store</h1>
+          <p class="lede hide-m">Each template is designed once and reused for every page of its type, so new soaps, products and gift boxes slot in without new design work.</p>
+        </div>
+        <div class="grid rail" style="--c:4" id="tpl" data-rail></div>
+      </section>
+
+      <section class="sec" id="seo">
+        <div>
+          <div class="eye">06 · SEO Setup</div>
+          <h1>Found in Germany, <em>not only through ads</em></h1>
+          <p class="lede hide-m">A one-time setup during the build, so the store launches ready to be indexed in German search.</p>
+        </div>
+        <div class="grid rail" style="--c:5" data-rail>
+          <div class="it"><div class="k"><i class="ph ph-magnifying-glass"></i>Research</div><h3>German keywords</h3><p>Terms German shoppers use for hand-made, natural and fragrance soaps, mapped to home, collection and product pages.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-text-aa"></i>On-page</div><h3>Titles and meta</h3><p>Page titles, meta descriptions, headings, image alt text and clean URLs, in German and English.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-code"></i>Markup</div><h3>Structured data</h3><p>Product, review, organisation and FAQ markup so results can show prices, ratings and answers.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-globe"></i>Countries</div><h3>Languages</h3><p>Language tags for German and English, and URLs that carry over when the UK and France are added.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-check-square"></i>Launch</div><h3>Indexing and speed</h3><p>Search Console connected, sitemap submitted, image and page speed checks before launch.</p></div>
+        </div>
+        <p class="note"><strong>Setup, not a ranking promise.</strong> SEO results build over months; ongoing SEO can be quoted separately.</p>
+      </section>
+
+      <section class="sec" id="deliverables">
+        <div>
+          <div class="eye">07 · Deliverables</div>
+          <h1>What you <em>walk away with</em></h1>
+        </div>
+        <div class="grid rail" style="--c:3" data-rail>
+          <div class="it"><div class="k"><i class="ph ph-pencil-ruler"></i>Design</div><h3>Designs for all 7 templates</h3><p>Desktop and mobile, signed off before development begins.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-storefront"></i>Store</div><h3>A live Shopify store</h3><p>Built to the approved designs, set up for Germany and Switzerland, tested across browsers and devices.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-flask"></i>Packs</div><h3>Packs and the fragrance builder</h3><p>Mix-your-own packs, subscribe-and-save and the custom-notes soap page, working through checkout.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-plugs-connected"></i>Apps</div><h3>Apps, tracking and analytics</h3><p>FedEx tracking, order messages, reviews, chat bot, Meta pixel + CAPI, GA4 and Clarity, tested.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-magnifying-glass"></i>SEO</div><h3>German SEO setup</h3><p>Keyword map, on-page setup, structured data and indexing, done before launch.</p></div>
+          <div class="it"><div class="k"><i class="ph ph-link"></i>Review</div><h3>Staging link before go-live</h3><p>The full store on a preview link for your review and sign-off.</p></div>
+        </div>
+      </section>
+
+      <section class="sec" id="team">
+        <div>
+          <div class="eye">08 · Team &amp; Resources</div>
+          <h1>Who's <em>working on this</em></h1>
+        </div>
+        <div class="grid team" style="--c:4">
+          <div class="it"><div class="tic"><i class="ph ph-compass"></i></div><h3>Senior Product Consultant</h3><div class="role">Strategy &amp; Direction</div><p>Project direction, stakeholder alignment and quality oversight.</p></div>
+          <div class="it"><div class="tic"><i class="ph ph-paint-brush"></i></div><h3>Designer</h3><div class="role">UI / UX</div><p>All 7 templates, desktop and mobile. Primary design contact.</p></div>
+          <div class="it"><div class="tic"><i class="ph ph-cpu"></i></div><h3>Shopify Developer</h3><div class="role">Theme &amp; Apps</div><p>Theme build, packs and builder, country setup, apps and QA.</p></div>
+          <div class="it"><div class="tic"><i class="ph ph-magnifying-glass"></i></div><h3>SEO Specialist</h3><div class="role">German SEO</div><p>Keyword research, on-page setup, structured data and indexing.</p></div>
+        </div>
+        <div class="grid" style="--c:2">
+          <div class="it"><div class="k">From Troopod</div><p>Status updates · Design links each round · Staging link before go-live</p></div>
+          <div class="it"><div class="k">From Timeless</div><p>Consolidated feedback · Brand files, product data and German copy · Store, domain and app access</p></div>
+        </div>
+      </section>
+
+      <section class="sec" id="timeline">
+        <div>
+          <div class="eye">09 · Timeline &amp; Milestones</div>
+          <h1>Four weeks: <em>two for design, two for the build</em></h1>
+          <p class="lede hide-m">Each week moves forward once the previous step is approved, so the timeline is subject to approvals.</p>
+        </div>
+        <div class="grid rail" style="--c:4" data-rail>
+          <div class="it"><div class="wk">Week 1</div><div class="wkd">Design</div><h3>Home, collection and product</h3><p>Kickoff, core template designs, feedback rounds 1 and 2. Keyword research starts.</p><div class="tags"><span>Kickoff</span><span>Round 1</span><span>Round 2</span></div></div>
+          <div class="it"><div class="wk">Week 2</div><div class="wkd">Design</div><h3>Remaining templates and sign-off</h3><p>Fragrance builder, our story, gifting and support pages, round 3, design sign-off.</p><div class="tags"><span>Round 3</span><span>Sign-off</span></div></div>
+          <div class="it"><div class="wk">Week 3</div><div class="wkd">Development</div><h3>Shopify build</h3><p>Theme, packs and builder, German and English, € and CHF, apps and integrations.</p><div class="tags"><span>Theme</span><span>Packs</span><span>Apps</span></div></div>
+          <div class="it"><div class="wk">Week 4</div><div class="wkd">Development</div><h3>SEO, test, launch</h3><p>On-page SEO, tracking and checkout tests, staging review and launch.</p><div class="tags"><span>SEO</span><span>QA</span><span>Launch</span></div></div>
+        </div>
+        <p class="note"><strong>Subject to approvals.</strong> Depends on timely sign-offs, brand files, product data and German copy on schedule, and payment provider approval before launch.</p>
+      </section>
+
+      <section class="sec" id="revisions">
+        <div>
+          <div class="eye">10 · Revision Policy</div>
+          <h1>Three rounds in design, <em>freeze after sign-off</em></h1>
+        </div>
+        <div class="split">
+          <div style="display:grid;gap:12px">
+            <div class="it acc"><div class="k">The design freeze rule</div><h3>Design sign-off is the point of no return.</h3><p>All major changes (layout, sections, visual direction) happen before approval. After sign-off only minor amends are included; major rework is billed separately and moves the timeline.</p></div>
+            <details class="it acc-m" open><summary>Minor amends vs major rework</summary>
+              <div class="row a"><i class="ph ph-check-circle"></i><span><strong>Minor, included:</strong> copy corrections, colour tweaks, label or link updates, spacing, mobile QA fixes.</span></div>
+              <div class="row x"><i class="ph ph-warning-circle"></i><span><strong>Major, billed separately:</strong> restructuring or adding sections, new visual direction, new apps, templates beyond the 7.</span></div>
+            </details>
+          </div>
+          <div class="tbl"><table>
+            <thead><tr><th>Round</th><th>Stage</th><th>Scope</th><th></th></tr></thead>
+            <tbody>
+              <tr><td>Round 1</td><td>Core templates</td><td>Direction, layout, hierarchy, section order</td><td><span class="badge bg">Included</span></td></tr>
+              <tr><td>Round 2</td><td>Revised templates</td><td>Changes from round 1 refined</td><td><span class="badge bg">Included</span></td></tr>
+              <tr><td>Round 3</td><td>All 7 templates</td><td>Last refinements, then sign-off</td><td><span class="badge bg">Included</span></td></tr>
+              <tr><td>Staging</td><td>Built store</td><td>Packs, builder, checkout, mobile, links, copy. Minor amends only.</td><td><span class="badge bg">Included</span></td></tr>
+              <tr><td>More</td><td>Beyond the above</td><td>Any further feedback round</td><td><span class="badge ba">Billed</span></td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </section>
+
+      <section class="sec" id="commercials">
+        <div>
+          <div class="eye">11 · Commercials</div>
+          <h1>Clear, <em>upfront pricing</em></h1>
+          <p class="lede hide-m">Take the website and SEO setup together and save ₹25,000, or pick them separately. All prices exclude 18% GST.</p>
+        </div>
+        <div class="prices rail" data-rail>
+          <div class="pc rec">
+            <div class="ptag">Recommended</div>
+            <div class="ptype">One-time · bundle</div><div class="pname">Website development + SEO setup</div>
+            <div class="pamt">₹1,75,000 <small>+ GST</small></div><div class="psub">Instead of ₹2,00,000 · you save ₹25,000</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>UI/UX design of all 7 templates</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>Shopify theme build and launch</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>Packs of 4/8/12 and the custom-fragrance builder</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>Germany and Switzerland setup, DE and EN</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>Apps, tracking and analytics</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>German SEO setup</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>Proven features from our 1,000+ element CRO library, applied during design</div>
+          </div>
+          <div class="pc">
+            <div class="ptype">One-time</div><div class="pname">Website development</div>
+            <div class="pamt">₹1,50,000 <small>+ GST</small></div><div class="psub">Design + Shopify build + setup</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>UI/UX design of all 7 templates</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>Shopify theme build, packs and custom-fragrance builder</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>Germany and Switzerland setup, apps and integrations</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>3 design feedback rounds + staging review</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>Proven features from our 1,000+ element CRO library, applied during design</div>
+          </div>
+          <div class="pc">
+            <div class="ptype">One-time</div><div class="pname">SEO setup</div>
+            <div class="pamt">₹50,000 <small>+ GST</small></div><div class="psub">Before launch · DE and EN</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>German keyword research and page mapping</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>On-page setup for every template</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>Structured data and language tags</div>
+            <div class="pi"><i class="ph-bold ph-check"></i>Search Console, sitemap and speed checks</div>
+          </div>
+        </div>
+        <div class="grid" style="--c:2">
+          <div class="it"><div class="k">Creatives · billed separately · + GST</div>
+            <div class="pay"><span>Image</span><b>₹1,500 <small>each + GST</small></b></div>
+            <div class="pay"><span>Video</span><b>₹3,000 <small>each + GST</small></b></div>
+          </div>
+          <div class="it"><div class="k">Payment · bundle · + GST</div>
+            <div class="pay"><span>Advance<small>On sign-off</small></span><b>₹87,500 <small>+ GST</small></b></div>
+            <div class="pay"><span>Balance<small>On go-live</small></span><b>₹87,500 <small>+ GST</small></b></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="assets">
+        <div>
+          <div class="eye">12 · Assets Required</div>
+          <h1>What we need <em>from your side</em></h1>
+          <p class="lede hide-m">These inputs keep the project to four weeks.</p>
+        </div>
+        <div class="grid rail" style="--c:2" data-rail>
+          <div class="it"><div class="k">At kickoff</div>
+            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Brand files:</strong> logo, guidelines, fonts and colour codes.</span></div>
+            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Shopify access:</strong> a staff account, and access to the .de domain.</span></div>
+            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Product data:</strong> fragrances with scent families, pack prices in € and CHF, INCI in German and English.</span></div>
+            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Reviewers:</strong> named contacts for consolidated feedback.</span></div>
+          </div>
+          <div class="it"><div class="k">During design and build</div>
+            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Photos and video:</strong> product, process and facility media.</span></div>
+            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>German copy:</strong> your reviewed text for pages and products.</span></div>
+            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Legal texts:</strong> Impressum, privacy, terms and withdrawal policy.</span></div>
+            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Payment provider:</strong> approved to pay out to your Indian entity.</span></div>
+            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Accounts:</strong> FedEx, Meta Business Manager, Google Analytics, email or WhatsApp sender.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="nextsteps">
+        <div>
+          <div class="eye">13 · Next Steps</div>
+          <h1>Let's get <em>this moving</em></h1>
+        </div>
+        <div class="grid rail" style="--c:4" data-rail>
+          <div class="it"><div class="k">01</div><h3>Confirm the homepage direction</h3><p>Review the <a href="https://prayrit-troopod.github.io/timeless-beauty-secrets-de-structure/" target="_blank" rel="noopener">homepage structure</a> and confirm our recommendation.</p><span class="own">Timeless</span></div>
+          <div class="it"><div class="k">02</div><h3>Sign-off and advance</h3><p>Sign-off and the 50% advance (plus GST). Work begins the next business day.</p><span class="own">Timeless</span></div>
+          <div class="it"><div class="k">03</div><h3>Kickoff call</h3><p>Brand, templates, fragrances and packs, payments, assets and access.</p><span class="own">Both teams</span></div>
+          <div class="it"><div class="k">04</div><h3>Week 1 design begins</h3><p>Troopod starts the core templates and shares round 1.</p><span class="own">Troopod</span></div>
+        </div>
+        <div class="it acc"><div class="k">Questions or additions</div><p>Happy to walk through any part on a call before sign-off.<br><span style="color:var(--text3)">Contact:</span> <a href="mailto:prayrit.k@pushstart.in">prayrit.k@pushstart.in</a> · <span style="color:var(--text3)">Our work:</span> <a href="https://troopoddeck.pages.dev/" target="_blank" rel="noopener">troopoddeck.pages.dev</a></p></div>
+      </section>
+
+      <section class="sec" id="tnc">
+        <div>
+          <div class="eye">14 · Terms &amp; Conditions</div>
+          <h1>Protecting <em>both sides</em></h1>
+          <p class="lede hide-m">By confirming this proposal, Troopod and Timeless Beauty Secrets agree to the following.</p>
+        </div>
+        <div class="grid terms" style="--c:4" id="terms"></div>
+      </section>
+
+    </div>
+  </div>
+</div>
+
+<script>
+{
+  const H=[["Offer bar and menu","Three links, language and currency switch"],["Split hero","Calm promise, colourful bars, “Build your pack”"],["Trust strip","Free delivery, ~4 working days, FedEx, reviews"],["Explore by scent family","Filters change the fragrance tiles; no quiz"],["Build your pack","Pick 4, 8 or 12 and mix fragrances"],["Bestsellers","Stars, price per 100 g, quick add"],["How it is made","Video and story from Bangalore"],["Proof icons","From scratch · coconut-oil base · glycerin"],["Find the perfect fragrance","Two taps to a fragrance or gift pack"],["Reviews and footer","Photo reviews, tracking, help, legal"]];
+  document.getElementById('homeflow').innerHTML=H.map((h,i)=>'<div class="fr"><b>'+String(i+1).padStart(2,'0')+'</b><div><strong>'+h[0]+'</strong><span>'+h[1]+'</span></div></div>').join('');
+
+  const T=[["Template 1","Home",["Recommended structure from section 01","Scent explorer and “Build your pack”","Trust strip, how it's made, reviews"]],["Template 2","Collection",["Filter by scent family and pack size","Stars, price per 100 g, quick add","Ready for new soap types"]],["Template 3","Product",["Pack size, one-time or subscribe","Mix this fragrance into a pack","Notes, INCI, how to use, reviews"]],["Template 4","Custom-fragrance builder",["Pick notes for your own soap","Min. 12 bars, live price","Hosts “Build your pack” too"]],["Template 5","Our story & how it's made",["Made from scratch in your facility","Coconut-oil base and glycerin","Short how-it's-made video"]],["Template 6","Gifting",["Gift packs and gift boxes","Simple gift finder","Gift messages where supported"]],["Template 7","Support & legal",["FAQ and contact, chat bot","Order tracking with FedEx","Impressum, privacy, terms, withdrawal"]]];
+  document.getElementById('tpl').innerHTML=T.map(t=>'<div class="it"><div class="k">'+t[0]+'</div><h3>'+t[1]+'</h3><ul>'+t[2].map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('');
+
+  const G=[["Payment & cancellation",[["Advance is non-refundable","Once work has begun."],["Cancellation mid-project","Invoiced pro rata for work completed."],["Payment delays","Work may pause if a payment is over 7 business days late; timelines move."]]],["Scope & timelines",[["Change requests","Out-of-scope work is quoted separately and needs written confirmation."],["Design freeze","No major changes after sign-off without a change request."],["Client-side delays","Late feedback, assets, copy, access or approvals extend the timeline."],["Formal sign-off","Written email confirmation counts as sign-off at every stage."]]],["Content & ownership",[["Client content and compliance","Timeless is responsible for copy, claims, INCI and legal texts. Troopod gives no legal advice."],["Ownership on full payment","Designs, theme code and assets transfer on the final payment."],["Portfolio rights","Troopod may show the work unless asked otherwise in writing."]]],["Platforms & liability",[["Confidentiality","Pricing and project details stay confidential."],["Third-party platforms","Shopify, apps, payments and FedEx are paid by Timeless; Troopod isn't responsible for their outages or changes."],["Limitation of liability","Capped at fees paid; no indirect or business losses."]]]];
+  let n=0;
+  document.getElementById('terms').innerHTML=G.map(g=>'<details class="it acc-m" open><summary>'+g[0]+' ('+g[1].length+')</summary><h4 class="hide-m">'+g[0]+'</h4>'+g[1].map(t=>'<div class="term"><strong>'+String(++n).padStart(2,'0')+' · '+t[0]+'</strong><span>'+t[1]+'</span></div>').join('')+'</details>').join('');
+
+  const phone=matchMedia('(max-width:768px)');
+  const setFolds=()=>document.querySelectorAll('details.acc-m').forEach(d=>d.open=!phone.matches);
+  setFolds();phone.addEventListener('change',setFolds);
+
+  const rm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+  document.querySelectorAll('[data-rail]').forEach(r=>{
+    const items=[...r.children];
+    const nav=document.createElement('div');nav.className='rnav';
+    nav.innerHTML='<span></span><div><button type="button" aria-label="Previous card"><i class="ph-bold ph-caret-left"></i></button><button type="button" aria-label="Next card"><i class="ph-bold ph-caret-right"></i></button></div>';
+    r.after(nav);
+    const lab=nav.querySelector('span');const [prev,next]=nav.querySelectorAll('button');
+    const cur=()=>{const L=r.getBoundingClientRect().left;let best=0,d=1e9;items.forEach((el,i)=>{const x=Math.abs(el.getBoundingClientRect().left-L-16);if(x<d){d=x;best=i}});return best};
+    const go=i=>{i=Math.max(0,Math.min(items.length-1,i));r.scrollTo({left:items[i].offsetLeft-r.firstElementChild.offsetLeft,behavior:rm()})};
+    const upd=()=>{const c=cur();lab.textContent=(c+1)+' / '+items.length+' · swipe';prev.disabled=c===0;next.disabled=c===items.length-1};
+    prev.onclick=()=>go(cur()-1);next.onclick=()=>go(cur()+1);
+    r.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
+    r.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(cur()+1);e.preventDefault()}if(e.key==='ArrowLeft'){go(cur()-1);e.preventDefault()}});
+    upd();
+  });
+
+  const navs=[...document.querySelectorAll('.nav[data-sec]')];
+  const hint=document.getElementById('sectionHint');
+  const sb=document.querySelector('.sidebar'),ov=document.getElementById('mobOverlay');
+  const toggle=()=>{sb.classList.toggle('open');ov.classList.toggle('open')};
+  document.getElementById('hamb').onclick=toggle;ov.onclick=toggle;
+  const setActive=id=>{navs.forEach(x=>x.classList.toggle('on',x.dataset.sec===id));const s=document.getElementById(id);if(hint&&s)hint.textContent=s.querySelector('.eye').textContent};
+  navs.forEach(x=>x.addEventListener('click',()=>{document.getElementById(x.dataset.sec).scrollIntoView({behavior:rm()});history.replaceState(null,'','#'+x.dataset.sec);setActive(x.dataset.sec);sb.classList.remove('open');ov.classList.remove('open')}));
+  const secs=[...document.querySelectorAll('.sec')];
+  const spy=()=>{const y=innerHeight*.35;let c=secs[0].id;for(const s of secs){if(s.getBoundingClientRect().top<=y)c=s.id}if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)c=secs[secs.length-1].id;setActive(c)};
+  addEventListener('scroll',spy,{passive:true});spy();
+}
+</script>
+</body>
+</html>
