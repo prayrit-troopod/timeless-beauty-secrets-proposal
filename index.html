@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
 <style>
-:root{--bg:#0B0B0D;--bg2:#111116;--bg3:#18181F;--accent:#8B6BF7;--accent2:#7B5CF5;--accent-lt:#B49CFB;--accent-dim:rgba(139,107,247,.08);--accent-border:rgba(139,107,247,.24);--green:#4FD18B;--green-dim:rgba(79,209,139,.1);--amber:#E8A23D;--amber-dim:rgba(232,162,61,.1);--text:#F2F2F4;--text2:#9A9AAB;--text3:#5C5C68;--border:rgba(255,255,255,.06);--border2:rgba(255,255,255,.11);--bar:61px}
+:root{--r-card:12px;--r-inner:6px;--r-ctl:8px;--bg:#0B0B0D;--bg2:#111116;--bg3:#18181F;--accent:#8B6BF7;--accent2:#7B5CF5;--accent-lt:#B49CFB;--accent-dim:rgba(139,107,247,.08);--accent-border:rgba(139,107,247,.24);--green:#4FD18B;--green-dim:rgba(79,209,139,.1);--amber:#E8A23D;--amber-dim:rgba(232,162,61,.1);--text:#F2F2F4;--text2:#9A9AAB;--text3:#5C5C68;--border:rgba(255,255,255,.06);--border2:rgba(255,255,255,.11);--bar:61px}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--bar)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -116,7 +116,7 @@ h1 em{font-style:normal;color:var(--accent-lt)}
 .wk{font:500 11.5px 'DM Mono',monospace;color:var(--accent)}
 .wkd{font-size:11px;color:var(--text3);margin-bottom:8px}
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
-.tags span{font:500 10.5px 'DM Mono',monospace;color:var(--text3);background:var(--bg3);border:1px solid var(--border);border-radius:5px;padding:2px 7px}
+.tags span{font:500 10.5px 'DM Mono',monospace;color:var(--text3);background:var(--bg3);border:1px solid var(--border);border-radius:var(--r-inner);padding:2px 8px}
 
 /* revisions */
 table{width:100%;border-collapse:collapse}
@@ -205,10 +205,9 @@ details>summary::-webkit-details-marker{display:none}
   .rail::-webkit-scrollbar{display:none}
   .rail>*{scroll-snap-align:start}
   .rnav{display:flex;align-items:center;justify-content:space-between;margin-top:-8px}
-  .rnav span{font:500 11px 'DM Mono',monospace;color:var(--text3)}
-  .rnav div{display:flex;gap:8px}
-  .rnav button{width:44px;height:40px;border-radius:8px;border:1px solid var(--border2);background:var(--bg3);color:var(--text);font-size:16px;display:grid;place-items:center;cursor:pointer}
-  .rnav button:disabled{opacity:.35}
+  .rnav .arr{display:flex;gap:8px}
+  .rnav .arr button{width:44px;height:40px;border-radius:8px;border:1px solid var(--border2);background:var(--bg3);color:var(--text);font-size:16px;display:grid;place-items:center;cursor:pointer}
+  .rnav .arr button:disabled{opacity:.35}
   .flow{grid-template-columns:1fr 1fr;gap:10px}
   .fr{padding:12px;gap:10px;flex-direction:column}.fr span{display:none}.fr strong{font-size:13.5px;line-height:1.35}
   .metrics{grid-template-columns:repeat(2,1fr);gap:12px}
@@ -248,6 +247,54 @@ details>summary::-webkit-details-marker{display:none}
   .row{padding:6px 0;font-size:13px}
 }
 
+
+/* ===== pills (rail position) ===== */
+.dots{display:flex;align-items:center;gap:2px}
+.pill{width:22px;height:24px;border:0;background:none;cursor:pointer;display:grid;place-items:center;padding:0}
+.pill::before{content:"";width:6px;height:6px;border-radius:999px;background:rgba(255,255,255,.18);transition:width .25s,background .25s}
+.pill.on::before{width:20px;background:linear-gradient(90deg,var(--accent),var(--accent-lt));box-shadow:0 0 10px rgba(139,107,247,.55)}
+.pill:focus-visible{outline:2px solid var(--accent-lt);outline-offset:2px;border-radius:6px}
+
+/* ===== nested radii: inner = outer - border - padding, never below half the outer =====
+   card 12 / pad 16-20  -> inner boxes 6 (half of 12)
+   flow tile 10 / pad 10 -> badge 5-6
+   popup 14 / inset 10  -> buttons 8 (14-1-10 = 3, held at 7-8)
+   price card 12 / tag inset 14 -> tag 6 */
+.it,.pc,.m,.tbl,.acc-m{border-radius:var(--r-card)}
+.fr{border-radius:10px}.fr b{border-radius:5px}
+.own,.badge,.ptag,.tags span{border-radius:var(--r-inner)}
+.pop-box{border-radius:14px}.pop-act a,.pop-act button{border-radius:var(--r-ctl)}
+.note{border-radius:10px}
+
+/* ===== depth ===== */
+:root{--hi:inset 0 1px 0 rgba(255,255,255,.06);--lift:0 1px 2px rgba(0,0,0,.45),0 10px 28px -14px rgba(0,0,0,.75)}
+body{background:radial-gradient(1200px 700px at 70% -10%,rgba(139,107,247,.09),transparent 60%),radial-gradient(900px 600px at 0% 110%,rgba(123,92,245,.06),transparent 60%) fixed,var(--bg)}
+.sidebar{box-shadow:1px 0 0 rgba(255,255,255,.03),12px 0 40px -20px rgba(0,0,0,.8)}
+.topbar{box-shadow:0 1px 0 rgba(255,255,255,.03),0 12px 30px -18px rgba(0,0,0,.9)}
+.sec{border-top:0;position:relative}
+.sec+.sec::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.09) 20%,rgba(139,107,247,.22) 50%,rgba(255,255,255,.09) 80%,transparent)}
+.it,.m,.fr,.pc,.tbl{background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0) 55%),var(--bg2);border-color:rgba(255,255,255,.075);box-shadow:var(--hi),var(--lift)}
+.it.acc{background:linear-gradient(180deg,rgba(139,107,247,.14),rgba(139,107,247,.05) 70%),var(--bg2);border-color:var(--accent-border);box-shadow:inset 0 1px 0 rgba(180,156,251,.18),var(--lift),0 18px 50px -30px rgba(139,107,247,.45)}
+.pc.rec{background:linear-gradient(170deg,rgba(139,107,247,.18),rgba(139,107,247,.04) 45%,rgba(255,255,255,0) 70%),var(--bg2);box-shadow:inset 0 1px 0 rgba(180,156,251,.25),0 0 0 1px rgba(139,107,247,.35),0 24px 60px -24px rgba(139,107,247,.55),var(--lift)}
+.ptag{box-shadow:0 4px 14px -4px rgba(139,107,247,.7),inset 0 1px 0 rgba(255,255,255,.25)}
+.m-n,.pamt{text-shadow:0 0 24px rgba(139,107,247,.35)}
+.btn{background:linear-gradient(180deg,#9A7DF9,var(--accent) 55%,var(--accent2));box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 1px 2px rgba(0,0,0,.4),0 10px 24px -10px rgba(139,107,247,.75);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 2px 4px rgba(0,0,0,.4),0 16px 32px -12px rgba(139,107,247,.85)}
+.chip,.tags span,.own{box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.tic{box-shadow:inset 0 1px 0 rgba(180,156,251,.2),0 6px 18px -8px rgba(139,107,247,.6)}
+.fr b{box-shadow:inset 0 1px 0 rgba(180,156,251,.15)}
+th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
+.note{box-shadow:inset 0 1px 0 rgba(255,214,150,.08),0 8px 24px -16px rgba(0,0,0,.8)}
+.status-pill,.sb-pill{box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.nav.on{box-shadow:inset 0 1px 0 rgba(139,107,247,.12)}
+.rnav .arr button{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 4px 12px -6px rgba(0,0,0,.8)}
+.pop-box{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 40px 120px -30px rgba(0,0,0,.9),0 0 80px -30px rgba(139,107,247,.5)}
+@media (hover:hover) and (min-width:769px){
+  .it,.m,.fr,.pc{transition:transform .25s cubic-bezier(.2,.7,.3,1),border-color .25s,box-shadow .25s}
+  .it:hover,.m:hover,.fr:hover,.pc:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.13);box-shadow:var(--hi),0 2px 4px rgba(0,0,0,.45),0 18px 40px -16px rgba(0,0,0,.85)}
+  .pc.rec:hover{box-shadow:inset 0 1px 0 rgba(180,156,251,.25),0 0 0 1px rgba(139,107,247,.5),0 30px 70px -24px rgba(139,107,247,.65),var(--lift)}
+}
+@media (prefers-reduced-motion:reduce){.it,.m,.fr,.pc,.btn,.pill::before{transition:none!important}.it:hover,.m:hover,.fr:hover,.pc:hover,.btn:hover{transform:none!important}}
 </style>
 </head>
 <body>
@@ -599,12 +646,13 @@ details>summary::-webkit-details-marker{display:none}
   document.querySelectorAll('[data-rail]').forEach(r=>{
     const items=[...r.children];
     const nav=document.createElement('div');nav.className='rnav';
-    nav.innerHTML='<span></span><div><button type="button" aria-label="Previous card"><i class="ph-bold ph-caret-left"></i></button><button type="button" aria-label="Next card"><i class="ph-bold ph-caret-right"></i></button></div>';
+    nav.innerHTML='<div class="dots" role="group" aria-label="Cards">'+items.map((_,i)=>'<button type="button" class="pill" aria-label="Card '+(i+1)+' of '+items.length+'"></button>').join('')+'</div><div class="arr"><button type="button" aria-label="Previous card"><i class="ph-bold ph-caret-left"></i></button><button type="button" aria-label="Next card"><i class="ph-bold ph-caret-right"></i></button></div>';
     r.after(nav);
-    const lab=nav.querySelector('span');const [prev,next]=nav.querySelectorAll('button');
+    const pills=[...nav.querySelectorAll('.pill')];const [prev,next]=nav.querySelectorAll('.arr button');
     const cur=()=>{const L=r.getBoundingClientRect().left;let best=0,d=1e9;items.forEach((el,i)=>{const x=Math.abs(el.getBoundingClientRect().left-L-16);if(x<d){d=x;best=i}});return best};
     const go=i=>{i=Math.max(0,Math.min(items.length-1,i));r.scrollTo({left:items[i].offsetLeft-r.firstElementChild.offsetLeft,behavior:rm()})};
-    const upd=()=>{const c=cur();lab.textContent=(c+1)+' / '+items.length+' · swipe';prev.disabled=c===0;next.disabled=c===items.length-1};
+    const upd=()=>{const c=cur();pills.forEach((b,i)=>{b.classList.toggle('on',i===c);b.setAttribute('aria-current',i===c?'true':'false')});prev.disabled=c===0;next.disabled=c===items.length-1};
+    pills.forEach((b,i)=>b.onclick=()=>go(i));
     prev.onclick=()=>go(cur()-1);next.onclick=()=>go(cur()+1);
     r.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
     r.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(cur()+1);e.preventDefault()}if(e.key==='ArrowLeft'){go(cur()-1);e.preventDefault()}});
