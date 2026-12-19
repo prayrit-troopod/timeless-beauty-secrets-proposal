@@ -185,7 +185,8 @@ details>summary::-webkit-details-marker{display:none}
   .main{margin-left:0;padding-top:var(--bar)}
   .topbar{display:none}
   .content{padding:0 16px}
-  .sec{gap:14px;padding:20px 0}
+  .sec{min-height:0;justify-content:flex-start;gap:14px;padding:30px 0}
+  .sec:first-child{padding-top:20px}
   h1{font-size:23px;letter-spacing:-.03em}
   .eye{margin-bottom:6px;font-size:10.5px}
   .lede{font-size:14px;margin-top:6px}
@@ -233,7 +234,7 @@ details>summary::-webkit-details-marker{display:none}
   .row{padding:6px 0;font-size:13px}
 }
 @media (max-width:768px) and (max-height:780px){
-  .sec{gap:10px;padding:14px 0}h1{font-size:21px}
+  .sec{gap:12px;padding:24px 0}h1{font-size:21px}
   #commercials .psub{display:none}.pamt{font-size:23px}.pc .pname{font-size:15px}
 }
 </style>
