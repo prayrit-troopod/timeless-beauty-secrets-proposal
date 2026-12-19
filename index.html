@@ -60,7 +60,7 @@ a{color:var(--accent-lt)}
 body.locked{overflow:hidden}
 @media (max-width:768px){.pop{padding:0}.pop-box{height:100%;border-radius:0;border:0}.pop-hd span{display:none}.pop-act a .t{display:none}}
 /* one screen per section */
-.sec{min-height:calc(100vh - var(--bar));min-height:calc(100svh - var(--bar));display:flex;flex-direction:column;justify-content:center;gap:22px;padding:36px 0;border-top:1px solid var(--border);scroll-margin-top:var(--bar)}
+.sec{display:flex;flex-direction:column;justify-content:flex-start;gap:24px;padding:64px 0;border-top:1px solid var(--border);scroll-margin-top:var(--bar)}
 .sec:first-child{border-top:0}
 .eye{font-size:11px;font-weight:500;color:var(--accent);letter-spacing:1.6px;text-transform:uppercase;font-family:'DM Mono',monospace;margin-bottom:10px}
 h1{font-size:clamp(30px,2.6vw,42px);font-weight:600;letter-spacing:-.04em;line-height:1.1}
@@ -171,7 +171,7 @@ details>summary::-webkit-details-marker{display:none}
 .mob-overlay.open{display:block}
 .sidebar.open{transform:none!important}
 
-@media (min-height:1000px) and (min-width:1200px){.sec{gap:28px}h1{font-size:44px}}
+@media (min-height:1000px) and (min-width:1200px){.sec{gap:28px;padding:72px 0}h1{font-size:44px}}
 @media (max-width:1200px) and (min-width:769px){
   .grid{--c:2!important}.prices{grid-template-columns:1fr 1fr}.prices .rec{grid-column:1/-1}
   .flow{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}
@@ -240,7 +240,7 @@ details>summary::-webkit-details-marker{display:none}
 @media (min-width:769px){.acc-m>summary{display:none}}
 /* short screens (small laptops, small phones) */
 @media (min-width:769px) and (max-height:820px){
-  .sec{gap:14px;padding:22px 0}h1{font-size:32px}.eye{margin-bottom:6px}.lede{font-size:15px;margin-top:6px}
+  .sec{gap:18px;padding:44px 0}h1{font-size:32px}.eye{margin-bottom:6px}.lede{font-size:15px;margin-top:6px}
   .it{padding:13px 15px}.it .k{margin-bottom:5px}.it p,.it li{font-size:13px}
   .pc{padding:14px 16px}.pamt{font-size:26px;margin-top:4px}.psub{margin:2px 0 6px}.pi{margin-bottom:3px;font-size:12.5px}
   #commercials .grid .it{padding:10px 14px}#commercials .pay{padding:4px 0}
@@ -248,6 +248,11 @@ details>summary::-webkit-details-marker{display:none}
 }
 
 
+@media (min-width:769px){
+  #scope .acc-m{grid-column:1/-1}
+  #scope .xl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px}
+  #scope .xl .row{border-bottom:0;padding:5px 0}
+}
 /* ===== pills (rail position) ===== */
 .dots{display:flex;align-items:center;gap:2px}
 .pill{width:22px;height:24px;border:0;background:none;cursor:pointer;display:grid;place-items:center;padding:0}
@@ -410,13 +415,14 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
           <div class="it"><div class="k">06 · Shopify</div><h3>Payment setup support</h3><p>We help choose and connect payment methods that pay out to your Indian entity, once your provider approves them.</p></div>
           <div class="it"><div class="k">07 · SEO</div><h3>German SEO setup</h3><p>One-time setup before launch: keywords, meta data, structured data, language tags and indexing.</p></div>
           <details class="it acc-m" style="border-color:rgba(232,162,61,.24)" open>
-            <summary>Not included (5)</summary>
+            <summary>Not included (6)</summary>
             <div class="k hide-m" style="color:var(--amber)">Not included</div>
-            <div class="row x"><i class="ph ph-x-circle"></i><span><strong>German copy and translation:</strong> you provide it; we place it.</span></div>
+            <div class="xl"><div class="row x"><i class="ph ph-x-circle"></i><span><strong>German copy and translation:</strong> you provide it; we place it.</span></div>
             <div class="row x"><i class="ph ph-x-circle"></i><span><strong>Legal texts and EU compliance:</strong> stay with you or your legal advisor.</span></div>
             <div class="row x"><i class="ph ph-x-circle"></i><span><strong>Shopify plan, paid apps, payment fees:</strong> paid by you directly.</span></div>
             <div class="row x"><i class="ph ph-x-circle"></i><span><strong>Images and creatives:</strong> billed at the rates in section 11.</span></div>
-            <div class="row x"><i class="ph ph-x-circle"></i><span><strong>Ad management and ongoing SEO.</strong></span></div>
+            <div class="row x"><i class="ph ph-x-circle"></i><span><strong>Domain:</strong> provided by you; any domain charges are yours.</span></div>
+            <div class="row x"><i class="ph ph-x-circle"></i><span><strong>Ad management and ongoing SEO.</strong></span></div></div>
           </details>
         </div>
       </section>
@@ -577,7 +583,7 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
         <div class="grid rail" style="--c:2" data-rail>
           <div class="it"><div class="k">At kickoff</div>
             <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Brand files:</strong> logo, guidelines, fonts and colour codes.</span></div>
-            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Shopify access:</strong> a staff account, and access to the .de domain.</span></div>
+            <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Shopify and domain:</strong> a staff account, and the .de domain you provide, with DNS access.</span></div>
             <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Product data:</strong> fragrances with scent families, pack prices in € and CHF, INCI in German and English.</span></div>
             <div class="row a"><i class="ph-bold ph-arrow-right"></i><span><strong>Reviewers:</strong> named contacts for consolidated feedback.</span></div>
           </div>
@@ -634,7 +640,7 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
   const T=[["Template 1","Home",["Recommended structure from section 01","Scent explorer and “Build your pack”","Trust strip, how it's made, reviews"]],["Template 2","Collection",["Filter by scent family and pack size","Stars, price per 100 g, quick add","Ready for new soap types"]],["Template 3","Product",["Pack size, one-time or subscribe","Mix this fragrance into a pack","Notes, INCI, how to use, reviews"]],["Template 4","Custom-fragrance builder",["Pick notes for your own soap","Min. 12 bars, live price","Hosts “Build your pack” too"]],["Template 5","Our story & how it's made",["Made from scratch in your facility","Coconut-oil base and glycerin","Short how-it's-made video"]],["Template 6","Gifting",["Gift packs and gift boxes","Simple gift finder","Gift messages where supported"]],["Template 7","Support & legal",["FAQ and contact, chat bot","Order tracking with FedEx","Impressum, privacy, terms, withdrawal"]]];
   document.getElementById('tpl').innerHTML=T.map(t=>'<div class="it"><div class="k">'+t[0]+'</div><h3>'+t[1]+'</h3><ul>'+t[2].map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('');
 
-  const G=[["Payment & cancellation",[["Advance is non-refundable","Once work has begun."],["Cancellation mid-project","Invoiced pro rata for work completed."],["Payment delays","Work may pause if a payment is over 7 business days late; timelines move."]]],["Scope & timelines",[["Change requests","Out-of-scope work is quoted separately and needs written confirmation."],["Design freeze","No major changes after sign-off without a change request."],["Client-side delays","Late feedback, assets, copy, access or approvals extend the timeline."],["Formal sign-off","Written email confirmation counts as sign-off at every stage."]]],["Content & ownership",[["Client content and compliance","Timeless is responsible for copy, claims, INCI and legal texts. Troopod gives no legal advice."],["Ownership on full payment","Designs, theme code and assets transfer on the final payment."],["Portfolio rights","Troopod may show the work unless asked otherwise in writing."]]],["Platforms & liability",[["Confidentiality","Pricing and project details stay confidential."],["Third-party platforms","Shopify, apps, payments and FedEx are paid by Timeless; Troopod isn't responsible for their outages or changes."],["Limitation of liability","Capped at fees paid; no indirect or business losses."]]]];
+  const G=[["Payment & cancellation",[["Advance is non-refundable","Once work has begun."],["Cancellation mid-project","Invoiced pro rata for work completed."],["Payment delays","Work may pause if a payment is over 7 business days late; timelines move."]]],["Scope & timelines",[["Change requests","Out-of-scope work is quoted separately and needs written confirmation."],["Design freeze","No major changes after sign-off without a change request."],["Client-side delays","Late feedback, assets, copy, access or approvals extend the timeline."],["Formal sign-off","Written email confirmation counts as sign-off at every stage."]]],["Content & ownership",[["Client content and compliance","Timeless is responsible for copy, claims, INCI and legal texts. Troopod gives no legal advice."],["Ownership on full payment","Designs, theme code and assets transfer on the final payment."],["Portfolio rights","Troopod may show the work unless asked otherwise in writing."]]],["Platforms & liability",[["Confidentiality","Pricing and project details stay confidential."],["Third-party platforms","The domain, Shopify, apps, payments and FedEx are provided and paid by Timeless; Troopod bears no such charges, and isn't responsible for their outages or changes."],["Limitation of liability","Capped at fees paid; no indirect or business losses."]]]];
   let n=0;
   document.getElementById('terms').innerHTML=G.map(g=>'<details class="it acc-m" open><summary>'+g[0]+' ('+g[1].length+')</summary><h4 class="hide-m">'+g[0]+'</h4>'+g[1].map(t=>'<div class="term"><strong>'+String(++n).padStart(2,'0')+' · '+t[0]+'</strong><span>'+t[1]+'</span></div>').join('')+'</details>').join('');
 
