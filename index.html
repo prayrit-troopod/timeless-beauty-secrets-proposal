@@ -45,6 +45,20 @@ a{color:var(--accent-lt)}
 .status-pill .dot{background:var(--amber)}
 .content{max-width:1400px;margin:0 auto;padding:0 clamp(32px,4vw,72px)}
 
+/* structure popup */
+.pop{position:fixed;inset:0;z-index:500;display:none;align-items:center;justify-content:center;padding:28px;background:rgba(5,5,8,.78);backdrop-filter:blur(6px)}
+.pop.open{display:flex}
+.pop-box{width:min(1600px,100%);height:min(92vh,1100px);background:var(--bg2);border:1px solid var(--border2);border-radius:14px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 40px 120px -40px rgba(139,107,247,.45)}
+.pop-hd{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;border-bottom:1px solid var(--border)}
+.pop-hd strong{font-size:14px;font-weight:600}
+.pop-hd span{font:400 11px 'DM Mono',monospace;color:var(--text3)}
+.pop-act{margin-left:auto;display:flex;gap:8px}
+.pop-act a,.pop-act button{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--border2);background:var(--bg3);color:var(--text);font:500 13px 'DM Sans',sans-serif;text-decoration:none;cursor:pointer}
+.pop-act button{width:40px;padding:0;justify-content:center;font-size:17px}
+.pop-act a:hover,.pop-act button:hover{border-color:var(--accent);color:var(--accent-lt)}
+.pop iframe{flex:1;width:100%;border:0;background:#fff}
+body.locked{overflow:hidden}
+@media (max-width:768px){.pop{padding:0}.pop-box{height:100%;border-radius:0;border:0}.pop-hd span{display:none}.pop-act a .t{display:none}}
 /* one screen per section */
 .sec{min-height:calc(100vh - var(--bar));min-height:calc(100svh - var(--bar));display:flex;flex-direction:column;justify-content:center;gap:22px;padding:36px 0;border-top:1px solid var(--border);scroll-margin-top:var(--bar)}
 .sec:first-child{border-top:0}
@@ -274,7 +288,7 @@ details>summary::-webkit-details-marker{display:none}
             <div class="eye">01 · Proposed Structure</div>
             <h1>The <em>proposed homepage structure</em></h1>
             <p class="lede">We mapped how the German store's homepage should work: a fragrance-first store, a calm story-led store, and the mix we recommend for your soaps, with every block annotated.</p>
-            <div style="margin-top:18px"><a class="btn" href="https://prayrit-troopod.github.io/timeless-beauty-secrets-de-structure/" target="_blank" rel="noopener">Open the structure <i class="ph-bold ph-arrow-up-right"></i></a></div>
+            <div style="margin-top:18px"><a class="btn" id="openStructure" href="https://prayrit-troopod.github.io/timeless-beauty-secrets-de-structure/" target="_blank" rel="noopener" aria-haspopup="dialog">Open the structure <i class="ph-bold ph-arrows-out"></i></a></div>
             <p class="note hide-m" style="margin-top:18px"><strong>Structure only.</strong> Layout and purpose, not final visuals. Colours, type and photography are designed in Week 1 from your brand guidelines.</p>
           </div>
           <div>
@@ -545,6 +559,14 @@ details>summary::-webkit-details-marker{display:none}
   </div>
 </div>
 
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="popTitle">
+  <div class="pop-box">
+    <div class="pop-hd"><div><strong id="popTitle">Homepage structure</strong><br><span>Timeless Beauty Secrets · German store</span></div>
+      <div class="pop-act"><a href="https://prayrit-troopod.github.io/timeless-beauty-secrets-de-structure/" target="_blank" rel="noopener"><i class="ph-bold ph-arrow-up-right"></i><span class="t">New tab</span></a><button type="button" id="popClose" aria-label="Close"><i class="ph-bold ph-x"></i></button></div>
+    </div>
+    <iframe id="popFrame" title="Homepage structure" loading="lazy"></iframe>
+  </div>
+</div>
 <script>
 {
   const H=[["Offer bar and menu","Three links, language and currency switch"],["Split hero","Calm promise, colourful bars, “Build your pack”"],["Trust strip","Free delivery, ~4 working days, FedEx, reviews"],["Explore by scent family","Filters change the fragrance tiles; no quiz"],["Build your pack","Pick 4, 8 or 12 and mix fragrances"],["Bestsellers","Stars, price per 100 g, quick add"],["How it is made","Video and story from Bangalore"],["Proof icons","From scratch · coconut-oil base · glycerin"],["Find the perfect fragrance","Two taps to a fragrance or gift pack"],["Reviews and footer","Photo reviews, tracking, help, legal"]];
@@ -577,6 +599,14 @@ details>summary::-webkit-details-marker{display:none}
     upd();
   });
 
+
+  // structure popup
+  const pop=document.getElementById('pop'),pf=document.getElementById('popFrame'),ob=document.getElementById('openStructure'),pc=document.getElementById('popClose');
+  const openPop=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.button===1)return;e.preventDefault();if(!pf.src)pf.src=ob.href;pop.classList.add('open');document.body.classList.add('locked');pc.focus()};
+  const closePop=()=>{pop.classList.remove('open');document.body.classList.remove('locked');ob.focus()};
+  ob.addEventListener('click',openPop);pc.addEventListener('click',closePop);
+  pop.addEventListener('click',e=>{if(e.target===pop)closePop()});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&pop.classList.contains('open'))closePop()});
   const navs=[...document.querySelectorAll('.nav[data-sec]')];
   const hint=document.getElementById('sectionHint');
   const sb=document.querySelector('.sidebar'),ov=document.getElementById('mobOverlay');
