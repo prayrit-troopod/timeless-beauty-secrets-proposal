@@ -588,6 +588,9 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
 .gx-hd .eb{font:500 11px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-lt)}
 .gx-hd h3{font-size:22px;font-weight:600;letter-spacing:-.015em;margin:4px 0 4px}
 .gx-hd p{color:var(--text2);font-size:14px;line-height:1.5}
+.gx-hd .gx-fee{display:inline-flex;align-items:flex-start;gap:8px;margin-top:6px;padding:7px 12px;border-radius:var(--r-ctl);background:var(--amber-dim);border:1px solid rgba(232,162,61,.28);color:var(--text);font-size:13px;line-height:1.45}
+.gx-hd .gx-fee i{color:var(--amber);font-size:16px;flex:none;margin-top:1px}
+.gx-hd .gx-fee b{color:var(--amber);font-weight:600}
 .gx-x{margin-left:auto;flex:none;width:40px;height:40px;border-radius:var(--r-ctl);border:1px solid var(--border2);background:var(--bg3);color:var(--text);font-size:17px;display:grid;place-items:center;cursor:pointer}
 .gx-x:hover{border-color:var(--accent);color:var(--accent-lt)}
 .gx-body{overflow:auto;padding:18px 24px 18px}
@@ -650,7 +653,8 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
   .gx-cost{padding-top:9px}.gx-cost .big{font-size:22px}.gx-cost .sub{font-size:12px}
   .gx-diff{margin-top:10px;padding:9px 16px}.gx-diff p{font-size:13px}.gx-note{margin-top:7px;font-size:11px}
 }
-@media (min-width:901px) and (max-height:790px){.gx-hd p{display:none}.gx-hd{padding-bottom:12px}.gx-opt{row-gap:7px}.gx-cost .big{font-size:21px}}
+@media (min-width:901px) and (max-height:820px){.gx-hd .gx-fee{padding:5px 10px;font-size:12.5px;margin-top:4px}}
+@media (min-width:901px) and (max-height:820px){.gx-note{display:none}.gx-hd{padding-bottom:12px}.gx-opt{row-gap:7px}.gx-cost .big{font-size:21px}}
 @media (max-width:900px){.gx-grid{grid-template-columns:1fr;grid-template-rows:none;row-gap:16px}.gx-opt{grid-row:auto;grid-template-rows:none}}
 @media (max-width:768px){
   .gx{padding:0}.gx-box{max-height:100%;height:100%;border-radius:0;border:0}
@@ -1084,7 +1088,7 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
       <div>
         <div class="eb">Going global</div>
         <h3 id="gxTitle">Two ways to run India, Europe and Vietnam</h3>
-        <p>Each region gets its own language, products, prices and offers. The difference is one website, or separate ones.</p>
+        <p class="gx-fee"><i class="ph-bold ph-info"></i><span><b>Paid to Shopify, not to Troopod.</b> The prices below are Shopify's own plan fees, billed by Shopify directly to you. They are not part of this proposal's commercials.</span></p>
       </div>
       <button type="button" class="gx-x" id="gxClose" aria-label="Close"><i class="ph-bold ph-x"></i></button>
     </div>
@@ -1119,7 +1123,7 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
           </div>
           <div class="gx-seo"><i class="ph-bold ph-trend-up"></i><span><b>Best for SEO.</b> Every region builds the ranking strength of one domain. One admin, one stock list, one set of reports.</span></div>
           <div class="gx-cost">
-            <div class="gx-lbl">Shopify cost</div>
+            <div class="gx-lbl">Paid to Shopify</div>
             <div class="big">≈ ₹2.0–2.2 lakh <small>/ month</small></div>
             <div class="sub"><b>$2,300/mo</b> on a 3-year term or <b>$2,500/mo</b> on a 1-year term. The checkout partner charges per order and approves the business before go-live.</div>
           </div>
@@ -1152,7 +1156,7 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
           </div>
           <div class="gx-seo"><i class="ph-bold ph-warning"></i><span><b>Same brand name, but SEO is shared less.</b> Google treats each subdomain partly as its own site. Linking tags send each country to the right store.</span></div>
           <div class="gx-cost">
-            <div class="gx-lbl">Shopify cost</div>
+            <div class="gx-lbl">Paid to Shopify</div>
             <div class="big">≈ ₹6–7.5k <small>/ month per new store</small></div>
             <div class="sub"><b>€56–74/mo</b> per store on Grow. Europe + Vietnam with location detection: <b>≈ ₹12–16.5k/month</b>. Subdomains are free; payment fees about <b>5–6% per order</b>.</div>
           </div>
@@ -1164,7 +1168,7 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
         <p><b>Option A costs about ₹1.8–2.1 lakh more per month</b> <span>(≈ ₹22–25 lakh a year). Worth moving up once Europe sells about ₹50–60 lakh a month.</span></p>
       </div>
 
-      <p class="gx-note">Shopify prices as of December 2026, converted at about ₹88/$ and ₹100/€. Shopify costs only: payment-partner fees, taxes, product registration and shipping differ by country and are quoted separately.</p>
+      <p class="gx-note">Shopify prices as of December 2026, converted at about ₹88/$ and ₹100/€. Payment-partner fees, taxes, product registration and shipping differ by country and are also outside this proposal.</p>
     </div>
   </div>
 </div>
