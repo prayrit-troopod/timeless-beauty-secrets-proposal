@@ -579,6 +579,94 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
 #commercials .ab-note.dim{color:var(--text3);font-size:12px;margin:8px 0 0}
 #commercials .addon>summary b:not(:has(small)){}
 @media (min-width:769px) and (max-height:820px){#commercials .addon{margin-top:6px}#commercials .addon>summary{min-height:48px;padding:7px 10px 7px 12px}#commercials .addons .psub.hint{padding-bottom:8px}}
+/* global options popup */
+.gx{position:fixed;inset:0;z-index:600;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(5,5,8,.8);backdrop-filter:blur(6px)}
+.gx.open{display:flex}
+.gx-box{width:min(1180px,100%);max-height:calc(100vh - 48px);display:flex;flex-direction:column;background:var(--bg2);border:1px solid var(--border2);border-radius:14px;overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 40px 120px -30px rgba(0,0,0,.9),0 0 80px -30px rgba(139,107,247,.5);animation:gxIn .35s cubic-bezier(.2,.7,.3,1)}
+@keyframes gxIn{from{opacity:0;transform:translateY(14px) scale(.985)}}
+.gx-hd{display:flex;align-items:flex-start;gap:16px;padding:18px 18px 14px 24px;border-bottom:1px solid var(--border)}
+.gx-hd .eb{font:500 11px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-lt)}
+.gx-hd h3{font-size:22px;font-weight:600;letter-spacing:-.015em;margin:4px 0 4px}
+.gx-hd p{color:var(--text2);font-size:14px;line-height:1.5}
+.gx-x{margin-left:auto;flex:none;width:40px;height:40px;border-radius:var(--r-ctl);border:1px solid var(--border2);background:var(--bg3);color:var(--text);font-size:17px;display:grid;place-items:center;cursor:pointer}
+.gx-x:hover{border-color:var(--accent);color:var(--accent-lt)}
+.gx-body{overflow:auto;padding:18px 24px 18px}
+
+/* both cards share one row grid, so every block starts on the same line */
+.gx-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(6,auto);column-gap:16px;row-gap:0}
+.gx-opt{grid-row:span 6;display:grid;grid-template-rows:subgrid;row-gap:12px;position:relative;border:1px solid var(--border2);border-radius:var(--r-card);background:linear-gradient(180deg,var(--bg3),rgba(24,24,31,.4));padding:18px 20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.gx-opt.rec{border-color:rgba(139,107,247,.45);background:radial-gradient(120% 60% at 0 0,rgba(139,107,247,.16),transparent 60%),linear-gradient(180deg,#1b1830,rgba(24,24,31,.5));box-shadow:inset 0 1px 0 rgba(180,156,251,.18),0 24px 60px -30px rgba(139,107,247,.55)}
+.gx-tag{justify-self:start;align-self:start;display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;border-radius:var(--r-inner);padding:4px 10px}
+.gx-opt.rec .gx-tag{color:var(--accent-lt);background:rgba(139,107,247,.16);border:1px solid var(--accent-border)}
+.gx-opt.lo .gx-tag{color:var(--green);background:var(--green-dim);border:1px solid rgba(79,209,139,.25)}
+.gx-opt h4{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.gx-opt .lede{color:var(--text2);font-size:13.5px;line-height:1.5;margin-top:3px}
+
+.gx-lbl{font:500 10.5px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--text3);margin-bottom:7px}
+.gx-steps{list-style:none;display:grid;gap:5px}
+.gx-steps li{display:flex;gap:9px;align-items:flex-start;font-size:13.5px;line-height:1.45}
+.gx-steps li i{flex:none;margin-top:2px;font-size:15px;color:var(--accent-lt)}
+.gx-opt.lo .gx-steps li i{color:var(--green)}
+.gx-steps li.neg i{color:var(--amber)}
+.gx-steps li span em{font-style:normal;color:var(--text2)}
+
+.gx-urls{display:grid;gap:4px}
+.gx-url{display:flex;align-items:center;gap:10px;padding:6px 10px;border-radius:var(--r-inner);background:rgba(0,0,0,.28);border:1px solid var(--border)}
+.gx-url .fl{font:600 10.5px 'DM Mono',monospace;color:var(--text2);width:24px;flex:none}
+.gx-url code{font:400 12.5px 'DM Mono',monospace;color:var(--text);overflow-wrap:anywhere}
+.gx-url code b{color:var(--accent-lt);font-weight:500}
+.gx-opt.lo .gx-url code b{color:var(--green)}
+
+.gx-seo{align-self:start;display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:var(--r-ctl);font-size:13px;line-height:1.5}
+.gx-seo i{font-size:17px;flex:none;margin-top:1px}
+.gx-opt.rec .gx-seo{background:var(--accent-dim);border:1px solid var(--accent-border)}
+.gx-opt.rec .gx-seo i{color:var(--accent-lt)}
+.gx-opt.lo .gx-seo{background:var(--amber-dim);border:1px solid rgba(232,162,61,.25)}
+.gx-opt.lo .gx-seo i{color:var(--amber)}
+
+.gx-cost{padding-top:12px;border-top:1px solid var(--border)}
+.gx-cost .gx-lbl{margin-bottom:4px}
+.gx-cost .big{font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.gx-cost .big small{font-size:13.5px;font-weight:500;color:var(--text2);letter-spacing:0}
+.gx-cost .sub{font-size:12.5px;color:var(--text2);margin-top:4px;line-height:1.5}
+.gx-cost .sub b{color:var(--text);font-weight:600;white-space:nowrap}
+
+.gx-diff{margin-top:14px;display:flex;align-items:center;gap:14px;padding:12px 18px;border-radius:var(--r-card);border:1px solid var(--border2);background:var(--bg3)}
+.gx-diff i{font-size:21px;color:var(--accent-lt);flex:none}
+.gx-diff p{font-size:13.5px;line-height:1.5}
+.gx-diff p b{font-weight:700}
+.gx-diff p span{color:var(--text2)}
+.gx-note{margin-top:10px;font-size:11.5px;color:var(--text3);line-height:1.55}
+
+/* shorter laptop screens: tighten further so it still fits */
+@media (min-width:901px) and (max-height:920px){
+  .gx{padding:14px}.gx-box{max-height:calc(100vh - 28px)}
+  .gx-hd{padding:14px 16px 10px 22px}.gx-hd h3{font-size:20px}.gx-hd p{font-size:13px}
+  .gx-body{padding:14px 22px}
+  .gx-opt{padding:14px 18px;row-gap:9px}.gx-opt h4{font-size:17px}.gx-opt .lede{font-size:13px}
+  .gx-steps{gap:3px}.gx-steps li{font-size:13px;line-height:1.4}
+  .gx-url{padding:4px 10px}.gx-url code{font-size:12px}
+  .gx-seo{padding:8px 11px;font-size:12.5px;line-height:1.45}
+  .gx-cost{padding-top:9px}.gx-cost .big{font-size:22px}.gx-cost .sub{font-size:12px}
+  .gx-diff{margin-top:10px;padding:9px 16px}.gx-diff p{font-size:13px}.gx-note{margin-top:7px;font-size:11px}
+}
+@media (min-width:901px) and (max-height:790px){.gx-hd p{display:none}.gx-hd{padding-bottom:12px}.gx-opt{row-gap:7px}.gx-cost .big{font-size:21px}}
+@media (max-width:900px){.gx-grid{grid-template-columns:1fr;grid-template-rows:none;row-gap:16px}.gx-opt{grid-row:auto;grid-template-rows:none}}
+@media (max-width:768px){
+  .gx{padding:0}.gx-box{max-height:100%;height:100%;border-radius:0;border:0}
+  .gx-hd{padding:16px 14px 12px 18px}.gx-hd h3{font-size:20px}
+  .gx-body{padding:16px 14px 22px}
+  .gx-opt{padding:16px}
+  .gx-diff{flex-direction:column;align-items:flex-start;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){.gx-box{animation:none}}
+/* global options trigger in Commercials header */
+.gx-hdrow{display:grid;grid-template-columns:1fr auto;column-gap:24px;align-items:end}.gx-hdrow>.lede{grid-column:1/-1;grid-row:2}.gx-hdrow>.gx-btn{grid-column:2;grid-row:1}
+.gx-btn{flex:none;display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 8px 0 14px;border-radius:var(--r-ctl);border:1px solid var(--accent-border);background:linear-gradient(135deg,rgba(139,107,247,.16),rgba(139,107,247,.04));color:var(--text);font:500 13.5px 'DM Sans',sans-serif;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 10px 30px -16px rgba(139,107,247,.7);transition:border-color .2s,transform .2s}
+.gx-btn>i:first-child{font-size:18px;color:var(--accent-lt)}
+.gx-btn .go{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:5px;background:var(--accent);color:#fff;font-size:14px}
+.gx-btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+@media (max-width:768px){.gx-hdrow{grid-template-columns:1fr;row-gap:14px}.gx-hdrow>.gx-btn{grid-column:1;grid-row:auto;justify-content:space-between;height:auto;min-height:48px;padding:8px 8px 8px 14px;text-align:left}}
 </style>
 </head>
 <body>
@@ -809,10 +897,13 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
       </section>
 
       <section class="sec" id="commercials">
-        <div>
-          <div class="eye">11 · Commercials</div>
-          <h1>Clear, <em>upfront pricing</em></h1>
+        <div class="gx-hdrow">
+          <div>
+            <div class="eye">11 · Commercials</div>
+            <h1>Clear, <em>upfront pricing</em></h1>
+          </div>
           <p class="lede hide-m">Two development plans to choose from, plus optional add-ons. All prices exclude 18% GST.</p>
+          <button type="button" class="gx-btn" id="gxOpen" aria-haspopup="dialog"><i class="ph-bold ph-globe-hemisphere-east"></i><span>Selling in India, Europe and Vietnam? <b>See the options</b></span><span class="go"><i class="ph-bold ph-arrow-right"></i></span></button>
         </div>
         <div class="prices rail" data-rail>
           <div class="pc">
@@ -987,6 +1078,97 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
     <iframe id="popFrame" title="Homepage structure" loading="lazy"></iframe>
   </div>
 </div>
+<div class="gx" id="gx" role="dialog" aria-modal="true" aria-labelledby="gxTitle">
+  <div class="gx-box">
+    <div class="gx-hd">
+      <div>
+        <div class="eb">Going global</div>
+        <h3 id="gxTitle">Two ways to run India, Europe and Vietnam</h3>
+        <p>Each region gets its own language, products, prices and offers. The difference is one website, or separate ones.</p>
+      </div>
+      <button type="button" class="gx-x" id="gxClose" aria-label="Close"><i class="ph-bold ph-x"></i></button>
+    </div>
+
+    <div class="gx-body">
+      <div class="gx-grid">
+
+        <!-- Option A -->
+        <article class="gx-opt rec">
+          <span class="gx-tag"><i class="ph-fill ph-star"></i>Option A · Simplest for customers</span>
+          <div>
+            <h4>One global store</h4>
+            <p class="lede">One website for every country, with local currency at checkout.</p>
+          </div>
+          <div>
+            <div class="gx-lbl">What it takes</div>
+            <ul class="gx-steps">
+              <li><i class="ph-bold ph-check-circle"></i><span>Move to <b>Shopify Plus</b></span></li>
+              <li><i class="ph-bold ph-check-circle"></i><span>A <b>cross-border checkout partner</b> (Global-e or Adyen) <em>for Europe and Vietnam</em></span></li>
+              <li><i class="ph-bold ph-check-circle"></i><span>India keeps its current checkout <em>(Razorpay, UPI)</em></span></li>
+              <li><i class="ph-bold ph-check-circle"></i><span>€, CHF and VND at checkout, with local payment methods</span></li>
+            </ul>
+          </div>
+          <div>
+            <div class="gx-lbl">How the website looks</div>
+            <div class="gx-urls">
+              <div class="gx-url"><span class="fl">IN</span><code>timelessbeautysecrets.com</code></div>
+              <div class="gx-url"><span class="fl">DE</span><code>timelessbeautysecrets.com<b>/de-de/</b></code></div>
+              <div class="gx-url"><span class="fl">EU</span><code>timelessbeautysecrets.com<b>/en-eu/</b></code></div>
+              <div class="gx-url"><span class="fl">VN</span><code>timelessbeautysecrets.com<b>/vi-vn/</b></code></div>
+            </div>
+          </div>
+          <div class="gx-seo"><i class="ph-bold ph-trend-up"></i><span><b>Best for SEO.</b> Every region builds the ranking strength of one domain. One admin, one stock list, one set of reports.</span></div>
+          <div class="gx-cost">
+            <div class="gx-lbl">Shopify cost</div>
+            <div class="big">≈ ₹2.0–2.2 lakh <small>/ month</small></div>
+            <div class="sub"><b>$2,300/mo</b> on a 3-year term or <b>$2,500/mo</b> on a 1-year term. The checkout partner charges per order and approves the business before go-live.</div>
+          </div>
+        </article>
+
+        <!-- Option B -->
+        <article class="gx-opt lo">
+          <span class="gx-tag"><i class="ph-bold ph-piggy-bank"></i>Option B · Lower cost, recommended to start</span>
+          <div>
+            <h4>Separate regional stores</h4>
+            <p class="lede">India stays as it is. Each new region gets its own subdomain store.</p>
+          </div>
+          <div>
+            <div class="gx-lbl">What it takes</div>
+            <ul class="gx-steps">
+              <li><i class="ph-bold ph-check-circle"></i><span>India store <b>stays as it is</b> <em>(Razorpay, UPI, Google Pay in ₹)</em></span></li>
+              <li><i class="ph-bold ph-check-circle"></i><span>A new <b>Shopify Grow</b> store for Europe in <b>euro</b>, Vietnam later</span></li>
+              <li><i class="ph-bold ph-check-circle"></i><span>Europe <b>pays in €</b> via <b>Razorpay international + PayPal</b> <em>(no EU company)</em></span></li>
+              <li><i class="ph-bold ph-check-circle"></i><span>A <b>"go to your region"</b> banner, plus a country switcher</span></li>
+              <li class="neg"><i class="ph-bold ph-warning-circle"></i><span>Each store is run separately <em>(orders, stock, reports)</em></span></li>
+            </ul>
+          </div>
+          <div>
+            <div class="gx-lbl">How the websites look</div>
+            <div class="gx-urls">
+              <div class="gx-url"><span class="fl">IN</span><code>timelessbeautysecrets.com</code></div>
+              <div class="gx-url"><span class="fl">EU</span><code><b>eu.</b>timelessbeautysecrets.com</code></div>
+              <div class="gx-url"><span class="fl">VN</span><code><b>vn.</b>timelessbeautysecrets.com</code></div>
+            </div>
+          </div>
+          <div class="gx-seo"><i class="ph-bold ph-warning"></i><span><b>Same brand name, but SEO is shared less.</b> Google treats each subdomain partly as its own site. Linking tags send each country to the right store.</span></div>
+          <div class="gx-cost">
+            <div class="gx-lbl">Shopify cost</div>
+            <div class="big">≈ ₹6–7.5k <small>/ month per new store</small></div>
+            <div class="sub"><b>€56–74/mo</b> per store on Grow. Europe + Vietnam with location detection: <b>≈ ₹12–16.5k/month</b>. Subdomains are free; payment fees about <b>5–6% per order</b>.</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="gx-diff">
+        <i class="ph-bold ph-scales"></i>
+        <p><b>Option A costs about ₹1.8–2.1 lakh more per month</b> <span>(≈ ₹22–25 lakh a year). Worth moving up once Europe sells about ₹50–60 lakh a month.</span></p>
+      </div>
+
+      <p class="gx-note">Shopify prices as of December 2026, converted at about ₹88/$ and ₹100/€. Shopify costs only: payment-partner fees, taxes, product registration and shipping differ by country and are quoted separately.</p>
+    </div>
+  </div>
+</div>
+
 <script>
 {
   const H=[["Offer bar and menu","Three links, language and currency switch"],["Split hero","Calm promise, colourful bars, “Build your pack”"],["Trust strip","Free delivery, ~4 working days, FedEx, reviews"],["Explore by scent family","Filters change the fragrance tiles; no quiz"],["Build your pack","Pick 4, 8 or 12 and mix fragrances"],["Bestsellers","Stars, price per 100 g, quick add"],["How it is made","Video and story from Bangalore"],["Proof icons","From scratch · coconut-oil base · glycerin"],["Find the perfect fragrance","Two taps to a fragrance or gift pack"],["Reviews and footer","Photo reviews, tracking, help, legal"]];
@@ -1028,6 +1210,14 @@ th{background:linear-gradient(180deg,#1D1D25,var(--bg3))}
   ob.addEventListener('click',openPop);pc.addEventListener('click',closePop);
   pop.addEventListener('click',e=>{if(e.target===pop)closePop()});
   addEventListener('keydown',e=>{if(e.key==='Escape'&&pop.classList.contains('open'))closePop()});
+
+  // global options popup
+  const gx=document.getElementById('gx'),gxo=document.getElementById('gxOpen'),gxc=document.getElementById('gxClose');
+  const gxOpen=()=>{gx.classList.add('open');document.body.classList.add('locked');gxc.focus()};
+  const gxClose=()=>{gx.classList.remove('open');document.body.classList.remove('locked');gxo.focus()};
+  gxo.addEventListener('click',gxOpen);gxc.addEventListener('click',gxClose);
+  gx.addEventListener('click',e=>{if(e.target===gx)gxClose()});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&gx.classList.contains('open'))gxClose()});
 
   // add-on rows: smooth open/close
   const RM=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
